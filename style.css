@@ -1,0 +1,103 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+.main{
+    height: 100%;
+    width: 100%;
+    padding: 15px;
+}
+
+.box{
+    height: 100%;
+    width: 100%;
+    background-color: aqua;
+    display: flex;
+    border-radius: 10px;
+    /* overflow: hidden; */
+}
+
+.logo{
+    height: 5vw;
+    padding-left: 5vw;
+}
+
+.pock{
+    height: 20vw;
+    padding-left: 2vw;
+}
+
+.left-box{
+    height: 100%;
+    overflow: hidden;
+    width: 60%;
+    font-family: sans-serif;
+    background-color: #FBC50B;
+    color: #010101;
+}
+
+
+.right-box{
+    height: 100%;
+    width: 40%;
+    background-color: #FBE8B3;
+    position: relative;
+}
+
+.right-box img{
+    position: absolute;
+    right: 50%;
+    top: 10%;
+    height: 35vw;
+}
+
+.text-box{
+    padding-top: 3vw;
+    padding-left: 5vw;
+}
+
+.left-box h4{
+    font-size: 2vw;
+    letter-spacing: 5px;
+
+}
+
+.left-box h1{
+    font-size: 10vw;
+    font-weight: 700;
+}
+
+.left-box p{
+    font-size: 1.5vw;
+    line-height: 2vw;
+}
+
+.divs{
+    display: flex;
+    flex-direction: column;
+    gap: 1vw;
+    padding-top: 35%;
+    padding-left:90%;
+}
+
+.divs .boxs{
+    border-radius: 50%;
+    height: 1.5vw;
+    width: 1.5vw;
+    background-color: #FBC50B;
+}
+
+.boxs:hover{
+    cursor: pointer;
+    scale: 1.09;
+    background-color: black;
+    transition: 0.5s;
+}
+
